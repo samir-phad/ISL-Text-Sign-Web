@@ -1,0 +1,7 @@
+speechrecognition==3.10.4
+pyaudio==0.2.14           # Windows: if this fails, install wheel from Gohlke
+pillow==10.4.0
+easygui==0.98.3
+numpy==1.26.4
+matplotlib==3.9.0
+opencv-python==4.10.0.84

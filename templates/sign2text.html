@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Sign to Text</title>
+
+    <!-- ✅ Fix scaling -->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <style>
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+            background: linear-gradient(135deg, #1e1e2f, #3a3a5f);
+            color: white;
+            text-align: center;
+        }
+
+        h2 {
+            margin-top: 30px;
+        }
+
+        .container {
+            background: white;
+            color: black;
+            margin: 40px auto;
+            padding: 20px;
+            width: 90%;
+            max-width: 900px;
+            border-radius: 15px;
+            box-shadow: 0 8px 20px rgba(0,0,0,0.3);
+        }
+
+        .camera {
+            width: 100%;
+            max-width: 800px;
+            border-radius: 10px;
+        }
+
+        .label {
+            margin-top: 15px;
+            font-size: 18px;
+            font-weight: bold;
+        }
+
+        .btn {
+            margin-top: 20px;
+            padding: 10px 20px;
+            font-size: 16px;
+            background: #2196F3;
+            color: white;
+            border: none;
+            border-radius: 8px;
+            cursor: pointer;
+        }
+
+        .btn:hover {
+            opacity: 0.9;
+        }
+    </style>
+</head>
+
+<body>
+
+<h2>📷 Sign to Text (Live Detection)</h2>
+
+<div class="container">
+
+    <!-- 🎥 CAMERA STREAM -->
+    <img src="{{ url_for('video_feed') }}" class="camera">
+
+    <div class="label">
+        Show your hand sign clearly in front of camera
+    </div>
+
+
+    <!-- 🔥 NEW IMAGE -->
+<div style="margin-top:20px;">
+    <h3>✋ Sample Hand Sign</h3>
+    <img src="/static/images/allGestures.png" 
+         style="width:60%; max-width:500px; border-radius:10px;">
+</div>
+
+
+    <!-- 🔙 BACK BUTTON -->
+    <br>
+    <a href="/">
+        <button class="btn">⬅ Back to Home</button>
+    </a>
+
+</div>
+
+</body>
+</html>

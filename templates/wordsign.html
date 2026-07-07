@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+
+<html>
+<head>
+    <title>Word Level Sign Detection</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+```
+<style>
+    body {
+        margin: 0;
+        font-family: Arial, sans-serif;
+        background: linear-gradient(135deg, #1e1e2f, #3a3a5f);
+        color: white;
+        text-align: center;
+    }
+
+    header {
+        padding: 20px;
+    }
+
+    .container {
+        margin-top: 30px;
+    }
+
+    .card {
+        width: 80%;
+        max-width: 900px;
+        margin: auto;
+        background: white;
+        color: black;
+        padding: 20px;
+        border-radius: 15px;
+        box-shadow: 0 10px 25px rgba(0,0,0,0.4);
+    }
+
+    /* ✅ FIXED CAMERA STYLE */
+    img {
+        width: 100%;
+        height: auto;              /* keep full frame */
+        max-height: 600px;         /* limit size */
+        object-fit: contain;       /* NO cropping */
+        background: black;         /* clean look */
+        border-radius: 10px;
+    }
+
+    #output {
+        margin-top: 15px;
+        font-size: 22px;
+        font-weight: bold;
+        color: #2196F3;
+    }
+
+    a {
+        display: block;
+        margin-top: 20px;
+        color: #ccc;
+        text-decoration: none;
+    }
+
+    a:hover {
+        color: white;
+    }
+</style>
+```
+
+</head>
+
+<body>
+
+<header>
+    <h1>🤟 Word Level Sign Detection</h1>
+    <p>Real-time AI-based word detection</p>
+</header>
+
+<div class="container">
+    <div class="card">
+
+```
+    <!-- ✅ LIVE CAMERA (NO CROPPING NOW) -->
+    <img src="{{ url_for('word_video_feed') }}">
+
+    <div id="output">Live detection running...</div>
+
+</div>
+```
+
+</div>
+
+<a href="/">⬅ Back to Home</a>
+
+</body>
+</html>

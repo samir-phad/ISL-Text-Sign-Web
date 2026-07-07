@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Text to Sign</title>
+
+    <!-- ✅ VERY IMPORTANT (fix small UI in Chrome) -->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <style>
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+            background: linear-gradient(135deg, #1e1e2f, #3a3a5f);
+            color: white;
+            text-align: center;
+        }
+
+        h2 {
+            margin-top: 30px;
+        }
+
+        .box {
+            background: white;
+            color: black;
+            padding: 25px;
+            margin: 40px auto;
+            width: 90%;              /* ✅ responsive */
+            max-width: 700px;        /* ✅ max size */
+            border-radius: 15px;
+            box-shadow: 0 8px 20px rgba(0,0,0,0.3);
+        }
+
+        input {
+            width: 90%;
+            max-width: 500px;
+            padding: 14px;
+            font-size: 18px;
+            border-radius: 8px;
+            border: 1px solid #ccc;
+        }
+
+        .btn {
+            margin-top: 15px;
+            padding: 12px 25px;
+            font-size: 18px;
+            border-radius: 8px;
+            border: none;
+            cursor: pointer;
+        }
+
+        .convert-btn {
+            background: #4CAF50;
+            color: white;
+        }
+
+        .voice-btn {
+            background:#2196F3;
+            color:white;
+            margin-left: 10px;
+        }
+
+        .btn:hover {
+            opacity: 0.9;
+        }
+
+        .output {
+            margin-top: 30px;
+        }
+
+        .gif {
+            width: 80%;
+            max-width: 500px;
+            border-radius: 10px;
+        }
+
+        .letter {
+            width: 80px;
+            margin: 5px;
+        }
+
+        .label {
+            margin-top: 15px;
+            font-size: 18px;
+            font-weight: bold;
+            color: #222;
+        }
+    </style>
+</head>
+
+<body>
+
+<h2>🤟 Text to Sign Translator</h2>
+
+<div class="box">
+
+<form method="POST">
+    <input type="text" name="text" placeholder="Enter text here...">
+    <br>
+
+    <button class="btn convert-btn" type="submit">Convert</button>
+
+    <button class="btn voice-btn" type="button" onclick="startVoice()">
+        🎤 Speak
+    </button>
+</form>
+
+<div class="output">
+
+{% if result %}
+    
+    {% if result is string %}
+        <img src="/{{ result }}" class="gif">
+
+        <div class="label">
+            Showing sign for: "{{ request.form['text'] }}"
+        </div>
+
+    {% else %}
+        {% for img in result %}
+            <img src="/{{ img }}" class="letter">
+        {% endfor %}
+
+        <div class="label">
+            Spelling: "{{ request.form['text'] }}"
+        </div>
+
+    {% endif %}
+
+{% endif %}
+
+</div>
+
+</div>
+
+<!-- 🎤 VOICE SCRIPT -->
+<script>
+function startVoice() {
+    try {
+        const SpeechRecognition = window.SpeechRecognition || window.webkitSpeechRecognition;
+
+        if (!SpeechRecognition) {
+            alert("Use Google Chrome");
+            return;
+        }
+
+        const recognition = new SpeechRecognition();
+        recognition.lang = "en-IN";
+
+        recognition.start();
+
+        recognition.onresult = function(event) {
+            document.querySelector('input[name="text"]').value =
+                event.results[0][0].transcript;
+        };
+
+        recognition.onerror = function(event) {
+            alert("Error: " + event.error);
+        };
+
+    } catch (e) {
+        alert("Voice not supported");
+    }
+}
+</script>
+
+</body>
+</html>

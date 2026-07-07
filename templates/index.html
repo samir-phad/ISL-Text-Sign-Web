@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+
+<html>
+<head>
+    <title>Sign Language Translator</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+```
+<style>
+    body {
+        margin: 0;
+        font-family: Arial, sans-serif;
+        background: linear-gradient(135deg, #1e1e2f, #3a3a5f);
+        color: white;
+        text-align: center;
+    }
+
+    header {
+        padding: 30px 20px;
+    }
+
+    header h1 {
+        font-size: 36px;
+    }
+
+    header p {
+        color: #ccc;
+    }
+
+    .container {
+        display: flex;
+        justify-content: center;
+        flex-wrap: wrap;
+        gap: 25px;
+        margin-top: 40px;
+    }
+
+    .card {
+        background: white;
+        color: black;
+        padding: 20px;
+        border-radius: 15px;
+        width: 280px;
+        box-shadow: 0 10px 25px rgba(0,0,0,0.4);
+        transition: 0.3s;
+    }
+
+    .card:hover {
+        transform: translateY(-10px) scale(1.05);
+    }
+
+    .card img {
+        width: 100%;
+        height: 160px;
+        border-radius: 10px;
+    }
+
+    .btn {
+        margin-top: 15px;
+        padding: 12px 20px;
+        border: none;
+        font-size: 16px;
+        border-radius: 8px;
+        cursor: pointer;
+        color: white;
+    }
+
+    .btn-green {
+        background: linear-gradient(45deg, #4CAF50, #66bb6a);
+    }
+
+    .btn-blue {
+        background: linear-gradient(45deg, #2196F3, #42a5f5);
+    }
+
+    .btn:hover {
+        opacity: 0.9;
+    }
+
+    @media (max-width: 768px) {
+        .card {
+            width: 90%;
+        }
+    }
+</style>
+```
+
+</head>
+
+<body>
+
+<header>
+    <h1>🤟 Indian Sign Language Translator</h1>
+    <p>Bridging communication between hearing and speech-impaired individuals</p>
+
+```
+<img src="/static/images/allGestures.png" 
+     style="width:90%; max-width:600px; border-radius:10px; margin-top:20px;">
+```
+
+</header>
+
+<div class="container">
+
+```
+<div class="card">
+    <img src="https://cdn-icons-png.flaticon.com/512/3135/3135715.png">
+    <h3>Text → Sign</h3>
+    <p>Convert text into sign language</p>
+    <a href="/text2sign"><button class="btn btn-green">Start</button></a>
+</div>
+
+<div class="card">
+    <img src="https://cdn-icons-png.flaticon.com/512/2942/2942813.png">
+    <h3>Sign → Text</h3>
+    <p>Detect gestures and convert to text</p>
+    <a href="/sign2text"><button class="btn btn-blue">Start</button></a>
+</div>
+
+<div class="card">
+    <img src="https://cdn-icons-png.flaticon.com/512/4712/4712109.png">
+    <h3>Word Sign → Text</h3>
+    <p>Real-time AI word detection</p>
+    <a href="/wordsign"><button class="btn btn-green">Start</button></a>
+</div>
+```
+
+</div>
+
+</body>
+</html>
