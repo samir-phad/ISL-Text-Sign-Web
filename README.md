@@ -8,10 +8,10 @@ A web application that bridges communication between hearing and speech-impaired
 
 This project provides two-way communication using Indian Sign Language.
 
-- ✋ Sign Language → Text
-- 📝 Text → Sign Language
-- 📷 Real-time hand gesture recognition using a webcam
-- 🤖 Deep Learning based gesture classification
+- ✋ Sign Language → Text.
+- 📝 Text → Sign Language.
+- 📷 Real-time hand gesture recognition using a webcam.
+- 🤖 Deep Learning based gesture classification.
 
 ---
 
