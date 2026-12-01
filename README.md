@@ -21,7 +21,7 @@ This project provides two-way communication using Indian Sign Language.
 - Text to Indian Sign Language translation.
 - Webcam-based gesture detection.
 - Deep Learning model for prediction.
-- User-friendly web interface
+- User-friendly web interface.
 - Flask-based web application
 
 ---
