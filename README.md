@@ -30,7 +30,7 @@ This project provides two-way communication using Indian Sign Language.
 
 - Python
 - Flask
-- TensorFlow / Keras
+- TensorFlow / Keras.
 - MediaPipe
 - OpenCV
 - HTML
