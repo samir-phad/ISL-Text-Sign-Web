@@ -39,7 +39,7 @@ This project provides two-way communication using Indian Sign Language.
 
 ---
 
-## 📂 Project Structure
+## 📂 Project Structure -
 
 ```
 ISL-Text-Sign-Web
