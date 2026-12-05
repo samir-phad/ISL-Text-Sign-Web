@@ -69,7 +69,7 @@ Move into the project
 cd ISL-Text-Sign-Web
 ```
 
-Install dependencies
+Install dependencies -
 
 ```bash
 pip install -r requirements.txt
