@@ -55,7 +55,7 @@ ISL-Text-Sign-Web
 
 ---
 
-## ⚙️ Installation
+## ⚙️ Installation -
 
 Clone the repository
 
