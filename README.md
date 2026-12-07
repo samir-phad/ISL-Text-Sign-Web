@@ -15,7 +15,7 @@ This project provides two-way communication using Indian Sign Language.
 
 ---
 
-## 🚀 Features
+## 🚀 Features -
 
 - Real-time Sign to Text conversion.
 - Text to Indian Sign Language translation.
