@@ -26,7 +26,7 @@ This project provides two-way communication using Indian Sign Language.
 
 ---
 
-## 🛠️ Technologies Used
+## 🛠️ Technologies Used -
 
 - Python.
 - Flask
