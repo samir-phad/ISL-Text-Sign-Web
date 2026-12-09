@@ -4,7 +4,7 @@ A web application that bridges communication between hearing and speech-impaired
 
 ---
 
-## 📌 Project Overview
+## 📌 Project Overview -
 
 This project provides two-way communication using Indian Sign Language.
 
