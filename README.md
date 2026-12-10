@@ -63,7 +63,7 @@ Clone the repository
 git clone https://github.com/samir-phad/ISL-Text-Sign-Web.git
 ```
 
-Move into the project
+Move into the project -
 
 ```bash
 cd ISL-Text-Sign-Web
